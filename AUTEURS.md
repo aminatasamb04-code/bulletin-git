@@ -1,4 +1,2 @@
-\# Auteurs
-
-\- Prénom Nom - Collègue Démo
-
+# Auteurs
+- Prénom Nom - Collègue Démo
