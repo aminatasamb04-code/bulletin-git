@@ -1,10 +1,8 @@
-
-
 \# Bulletin
 
 
 
-Ce programme calcule la moyenne de deux notes.
+Ce programme calcule la moyenne de trois notes.
 
 
 
@@ -17,6 +15,4 @@ Exécution : java Bulletin
 
 
 Le programme affiche également le nom de l'étudiant avant sa moyenne.
-
-
 
