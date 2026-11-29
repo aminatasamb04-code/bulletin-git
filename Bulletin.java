@@ -7,7 +7,7 @@ public class Bulletin {
         int note2 = 100;
         int note3 = 70;
 
-        int moyenne = (note1 + note2 + note3) / 3;
+        int moyenne = (note1 + note2 + note3) / 3 + 5;
 
         System.out.println("Étudiant : " + etudiant);
         System.out.println("Moyenne : " + moyenne);
