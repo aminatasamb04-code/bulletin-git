@@ -16,3 +16,7 @@ Exécution : java Bulletin
 
 Le programme affiche également le nom de l'étudiant avant sa moyenne.
 
+
+
+Règle : une branche et une pull request par tâche.
+
